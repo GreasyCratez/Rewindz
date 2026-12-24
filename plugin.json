@@ -1,0 +1,47 @@
+{
+  "name": "Rewindz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Rwdz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "REWINDZ",
+  "knobs": [
+    {
+      "parameter": 2,
+      "label": "Wear"
+    },
+    {
+      "parameter": 5,
+      "label": "Wow"
+    },
+    {
+      "parameter": 4,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 1,
+      "label": "Machine"
+    },
+    {
+      "parameter": 3,
+      "label": "Drive"
+    },
+    {
+      "parameter": 55,
+      "label": "Chance"
+    }
+  ],
+  "file32": "VST/rewindz-arm32.so",
+  "file64": "VST/rewindz-arm64.so",
+  "description": "A video deck and a drawer full of tape machines that nobody has serviced since 1991. Eighteen machines from studio reel to toy camera, real tape saturation with bias, wow, flutter, dropouts, chewed tape, tracking errors, dubs of dubs, a second deck, tape echo and room. The transport is playable: stop, pause, rewind, fast forward, slow and reverse in time with the song, by hand, by chance or from a sixteen step timer. One Wear knob takes it all from new to ruined.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

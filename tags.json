@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "rewindz",
+  "kind": "effect",
+  "style": "multi-fx",
+  "family": "Lo-fi",
+  "tags": ["lo-fi", "tape", "wow-flutter", "saturation", "tape-stop", "glitch", "delay", "circuit-bent"],
+  "clap": ["audio-effect", "multi-effects", "distortion", "glitch", "delay", "stereo"],
+  "vst3": "Fx|Distortion|Modulation"
+}
